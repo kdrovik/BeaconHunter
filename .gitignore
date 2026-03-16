@@ -1,0 +1,39 @@
+# --- Visual Studio / C++ ---
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+*.idb
+*.ipch
+*.sdf
+*.sln.docstates
+
+# --- .NET (C#) ---
+**/bin/
+**/obj/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# --- IDEs (Visual Studio Code) ---
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- OS Specific ---
+Thumbs.db
+desktop.ini
+
+# --- BeaconHunter Specific ---
+health
